@@ -1,0 +1,7 @@
+test/
+.git/
+.github/
+.DS_Store
+npm-debug.log*
+archives/
+*.tgz

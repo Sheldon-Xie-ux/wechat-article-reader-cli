@@ -1,0 +1,33 @@
+{
+  "name": "wechat-article-reader-cli",
+  "version": "0.1.0",
+  "description": "CLI for reading and archiving public WeChat Official Account articles as Markdown or JSON.",
+  "type": "module",
+  "bin": {
+    "wechat-article-reader": "./bin/wechat-article-reader.js",
+    "wechat-reader": "./bin/wechat-article-reader.js"
+  },
+  "files": [
+    "bin/",
+    "vendor/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "smoke": "wechat-article-reader --help"
+  },
+  "keywords": [
+    "wechat",
+    "weixin",
+    "mp.weixin.qq.com",
+    "official-account",
+    "markdown",
+    "scraper"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
